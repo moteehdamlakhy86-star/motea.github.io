@@ -1,0 +1,100 @@
+/* Footer */
+        footer {
+            background: #333;
+            color: #ddd;
+            text-align: center;
+            padding: 2rem;
+            font-size: 0.9rem;
+        }
+
+        /* متجاوب */
+        @media (max-width: 768px) {
+            .nav-links { display: none; }
+            h1 { font-size: 2.5rem; }
+            .cards { flex-direction: column; align-items: center; }
+        }
+    </style>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- شريط التنقل -->
+    <header>
+        <nav>
+            <div class="logo">MySite</div>
+            <div class="nav-links">
+                <a href="#home">الرئيسية</a>
+                <a href="#about">من نحن</a>
+                <a href="#contact">تواصل معنا</a>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Home -->
+    <section id="home">
+        <div class="container">
+            <div class="overlay">
+                <h1>مرحباً بكم في موقعنا</h1>
+                <p>نقدم لك تجربة رقمية مميزة بتصميم عصري وأداء فائق</p>
+                <a href="#contact"><button>ابدأ الآن</button></a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Us -->
+    <section id="about">
+        <div class="container">
+            <h2>من نحن</h2>
+            <p>نحن فريق شغوف بالتقنية، نهدف لتقديم حلول إبداعية تساعدك على النمو.</p>
+            <div class="cards">
+                <div class="card">
+                    <i class="fas fa-rocket"></i>
+                    <h3>سرعة فائقة</h3>
+                    <p>مواقع تعمل بأعلى أداء وسرعة تحميل.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-shield-alt"></i>
+                    <h3>أمان تام</h3>
+                    <p>حماية بياناتك هي أولويتنا القصوى.</p>
+                </div>
+                <div class="card">
+                    <i class="fas fa-users"></i>
+                    <h3>دعم 24/7</h3>
+                    <p>فريق دعم متاح على مدار الساعة.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Us -->
+    <section id="contact">
+        <div class="container">
+            <h2>تواصل معنا</h2>
+            <p>أرسل لنا رسالتك وسنرد خلال 24 ساعة</p>
+            <form>
+                <input type="text" placeholder="الاسم الكامل" required>
+                <input type="email" placeholder="البريد الإلكتروني" required>
+                <textarea rows="5" placeholder="رسالتك..." required></textarea>
+                <button type="submit">إرسال الرسالة</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>&copy; 2025 MySite. جميع الحقوق محفوظة.</p>
+    </footer>
+
+    <script>
+        // تمرير سلس عند النقر على الروابط
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                document.querySelector(this.getAttribute('href')).scrollIntoView({
+                    behavior: 'smooth'
+                });
+            });
+        });
+    </script>
+</body>
+</html>
